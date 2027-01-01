@@ -400,7 +400,7 @@ h3 { font-size: 1.22rem; }
 }
 .faq-icon { color: var(--rose); font-size: 1.5rem; line-height: 1; flex: none; }
 .faq-jawaban { max-height: 0; overflow: hidden; transition: max-height 0.45s ease; }
-.faq-item--buka .faq-jawaban { max-height: 260px; }
+.faq-item--buka .faq-jawaban { max-height: 420px; }
 .faq-jawaban p { padding: 0 26px 22px; color: var(--muted); }
 
 /* ---------- Area & CTA ---------- */
@@ -567,4 +567,113 @@ h3 { font-size: 1.22rem; }
   .stat:nth-child(3n+2), .stat:nth-child(3n) { border-left: none; }
   .stat:nth-child(2n) { border-left: 1px solid rgba(183, 110, 121, 0.22); }
   .banding { padding: 24px 18px; }
+}
+
+/* ---------- Responsif mobile (penyesuaian ukuran & kerapian) ---------- */
+@media (max-width: 720px) {
+  html { scroll-padding-top: 72px; }
+  .container { width: min(1140px, 100% - 32px); }
+  .section { padding: 56px 0; }
+  .section-head { margin-bottom: 30px; }
+  .eyebrow { font-size: 0.78rem; letter-spacing: 0.24em; }
+  .section-sub { font-size: 1rem; }
+  h2 { font-size: clamp(1.75rem, 7.5vw, 2.3rem); }
+  h3 { font-size: 1.18rem; }
+  .btn { padding: 13px 24px; }
+  .btn-icon { width: 48px; height: 48px; padding: 0; }
+  .btn-nav { padding: 11px 20px; }
+
+  .header { padding: 12px 16px; }
+  .logo-script { font-size: 1.95rem; }
+  .logo-sub { font-size: 0.56rem; letter-spacing: 0.34em; }
+  .burger span { width: 24px; }
+  .nav { top: calc(100% + 6px); }
+  .nav a:not(.btn) { padding: 11px; font-size: 1rem; }
+
+  .hero { padding: 104px 0 56px; }
+  .hero-inner { width: min(1140px, 100% - 32px); gap: 34px; }
+  .hero h1 { font-size: clamp(2.15rem, 9vw, 2.9rem); margin: 12px 0 16px; }
+  .hero-sub { font-size: 1rem; line-height: 1.7; }
+  .hero-rating { margin-top: 18px; font-size: 0.95rem; }
+  .hero-cta { margin-top: 24px; gap: 10px; }
+  .hero-cta:not(.hero-cta--center) .btn { flex: 1 1 100%; }
+  .hero-photo { width: min(350px, 92%); }
+  .hero-sprig { width: 96px; top: -18px; right: -10px; }
+  .hero-badge { left: 4px; bottom: 30px; padding: 8px 14px 10px; border-radius: 14px; }
+  .hero-badge-script { font-size: 1.55rem; }
+  .hero-badge span:last-child { font-size: 0.68rem; letter-spacing: 0.1em; }
+
+  .stats { margin-top: -24px; }
+  .stats-grid { padding: 16px 4px; border-radius: 22px; }
+  .stat { padding: 10px 6px; }
+  .stat strong { font-size: clamp(2.8rem, 12vw, 3.4rem); }
+  .stat span { font-size: 0.8rem; letter-spacing: 0.06em; }
+  .stat:last-child { grid-column: 1 / -1; border-left: none; border-top: 1px solid rgba(183, 110, 121, 0.22); padding-top: 14px; margin-top: 2px; }
+
+  .layanan-grid, .unggul-grid, .paket-grid { gap: 20px; }
+  .layanan-isi { padding: 18px 18px 20px; }
+  .layanan-isi p, .unggul-card p, .langkah-card p { font-size: 0.98rem; }
+  .unggul-card { padding: 24px 20px; }
+  .langkah-card { padding: 24px 20px; }
+  .paket-card { padding: 28px 20px 24px; }
+  .paket-harga { font-size: 1.8rem; }
+  .addon { padding: 22px 18px; }
+  .addon li { font-size: 0.96rem; }
+
+  .filter-bar { gap: 8px; margin-bottom: 24px; }
+  .filter-bar button { padding: 8px 16px; font-size: 0.92rem; }
+  .galeri-grid { gap: 10px; }
+  .galeri-caption { padding: 26px 10px 10px; }
+  .galeri-caption strong { font-size: 0.92rem; }
+  .galeri-caption small { font-size: 0.6rem; letter-spacing: 0.16em; }
+
+  .ba-layout, .tentang-layout { gap: 30px; }
+  .ba-wrap, .tentang-foto { width: min(340px, 100%); }
+  .tentang-sprig { width: 96px; bottom: -12px; left: -6px; }
+
+  .testi-text { font-size: 1.15rem; line-height: 1.55; margin: 16px 0 20px; }
+  .testi-nav { gap: 16px; margin-top: 22px; }
+  .testi-person img { width: 52px; height: 52px; }
+
+  .faq-item > button { padding: 16px 18px; font-size: 0.98rem; gap: 12px; }
+  .faq-jawaban p { padding: 0 18px 18px; font-size: 0.95rem; }
+  .faq-item--buka .faq-jawaban { max-height: 460px; }
+
+  .calendar { padding: 20px 14px; }
+  .calendar-head strong { font-size: 1.1rem; }
+  .calendar-head button { width: 36px; height: 36px; }
+  .calendar-days { gap: 4px; }
+  .calendar-dow { font-size: 0.68rem; letter-spacing: 0.06em; }
+  .calendar-date { font-size: 0.88rem; }
+  .calendar-legend { gap: 12px 18px; font-size: 0.84rem; }
+  .calendar-note { font-size: 0.82rem; }
+  .booking-form { padding: 20px 16px; gap: 14px; }
+  .booking-form label { font-size: 0.94rem; }
+  .booking-form input, .booking-form select, .booking-form textarea { padding: 12px 14px; border-radius: 12px; font-size: 1rem; }
+  .form-selected, .form-error { font-size: 0.92rem; }
+  .form-note { font-size: 0.84rem; }
+
+  .cta { padding: 72px 16px; }
+  .cta-script { font-size: clamp(2.2rem, 11vw, 3rem); }
+  .cta p { font-size: 0.98rem; }
+  .cta .hero-cta { gap: 10px; }
+
+  .footer { padding: 48px 0 0; }
+  .footer-grid { text-align: center; gap: 26px; padding-bottom: 32px; }
+  .footer p { margin-inline: auto; font-size: 0.95rem; }
+  .footer .logo { align-items: center; }
+  .footer a, .footer span { font-size: 0.95rem; }
+  .footer .footer-bottom { font-size: 0.82rem; padding: 16px 12px; line-height: 1.6; }
+
+  .wa-float { width: 52px; height: 52px; right: 14px; bottom: 14px; }
+  .wa-float svg { width: 26px; height: 26px; }
+  .lightbox { padding: 16px; }
+  .lightbox-close { top: 12px; right: 12px; width: 42px; height: 42px; }
+  .banding { padding: 20px 14px; }
+  .banding table { min-width: 500px; }
+  .banding th, .banding td { padding: 10px 8px; font-size: 0.88rem; }
+  .banding-note { font-size: 0.88rem; }
+  .paket-tabs { margin-bottom: 32px; padding: 5px; }
+  .paket-tabs button { padding: 10px 8px; font-size: 0.88rem; }
+  .chip--area { padding: 10px 20px; font-size: 0.95rem; }
 }
